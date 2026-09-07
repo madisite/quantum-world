@@ -27,7 +27,7 @@
 
     /* Path mapping */
     "ignoreDeprecations": "5.0",
-    "baseUrl": "./",
+    // "baseUrl": "./",
     "paths": {
       "@/*": ["./", "./client/*"],
       "@shared/*": ["./shared/*"]
